@@ -1,0 +1,27 @@
+# MagicBricks Clone Task List
+
+- [x] Setup Backend (FastAPI + SQLite) <!-- id: 0 -->
+    - [x] Initialize Python environment and dependencies <!-- id: 1 -->
+    - [x] Create database models (Property) <!-- id: 2 -->
+    - [x] Implement API endpoints (Search with filters) <!-- id: 3 -->
+    - [x] Create script to populate mock data (20 entries) <!-- id: 4 -->
+- [x] Setup Frontend (React + Vite) <!-- id: 5 -->
+    - [x] Initialize React project <!-- id: 6 -->
+    - [x] Create Search Component (Rent/Buy, City, Property Type, Budget) <!-- id: 7 -->
+    - [x] Create Property List Component <!-- id: 8 -->
+    - [x] Integrate API with Frontend <!-- id: 9 -->
+    - [x] Style application (MagicBricks simplistic look) <!-- id: 10 -->
+- [x] Verification <!-- id: 11 -->
+    - [x] Verify backend APIs <!-- id: 12 -->
+    - [x] Verify frontend search functionality <!-- id: 13 -->
+- [x] Add Property Images <!-- id: 14 -->
+    - [-] Generate mock images (Service Unavailable) <!-- id: 15 -->
+    - [x] Update database with image URLs <!-- id: 16 -->
+    - [x] Update frontend to display images <!-- id: 17 -->
+- [x] Implement Add Property Feature <!-- id: 20 -->
+    - [x] Create AddProperty page <!-- id: 21 -->
+    - [x] Add route in App.jsx <!-- id: 22 -->
+    - [x] Add navigation in Home.jsx <!-- id: 23 -->
+    - [x] Verify with test script <!-- id: 24 -->
+- [x] Export Project <!-- id: 18 -->
+    - [x] Copy to Documents/project1 <!-- id: 19 -->
